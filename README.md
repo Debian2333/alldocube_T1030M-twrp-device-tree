@@ -5,7 +5,7 @@
 
 设备                    | 酷比魔方 iPlay50 Pro
 -----------------------:|:-----------------------------------------
-SoC（芯片）             | 联发科 Helio G99（6 纳米）
+SoC（芯片）             | 联发科 Helio G99（mt6789）
 CPU                     | 八核（2×2.2 GHz Cortex-A76 + 6×2.0 GHz Cortex-A55）
 GPU                     | Mali-G57 MC2
 内存                    | 8 GB RAM
