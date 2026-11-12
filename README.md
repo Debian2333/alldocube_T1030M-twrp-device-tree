@@ -1,0 +1,109 @@
+## 酷比魔方 iPlay50 Pro（_T1030M_）
+## Recovery 设备树（TWRP）
+
+## 设备规格
+
+设备                    | 酷比魔方 iPlay50 Pro
+-----------------------:|:-----------------------------------------
+SoC（芯片）             | 联发科 Helio G99（6 纳米）
+CPU                     | 八核（2×2.2 GHz Cortex-A76 + 6×2.0 GHz Cortex-A55）
+GPU                     | Mali-G57 MC2
+内存                    | 8 GB RAM
+存储                    | 256/128 GB（UFS 2.1）
+MicroSD                 | microSDXC（独立卡槽）
+出厂安卓版本            | 13.0
+电池                    | 6000 mAh，不可拆卸(有人说是6200，有人说是3000)
+屏幕                    | 1200 × 2000 像素，10.4 英寸，60Hz
+摄像头                  | 后置 800 万像素；前置 500 万像素
+
+## 设备图片
+
+![ Alldocube iPlay50 Pro ](https://www.alldocube.com/en/wp-content/uploads/2022/11/1668754935-iplay50-thum.png "Alldocube iPlay50 Pro")
+
+## 功能
+
+能用的情况：
+
+- [x] ADB
+- [x] 显示
+- [x] Fastbootd正常 (线刷分区未测试，正常概率 99.99%）
+- [x] MTP
+- [x] Sideload
+- [x] USB OTG
+- [x] TWRP 刷机
+- [x] USB 鼠标
+- [x] USB 键盘
+- [x] USB 大容量存储模式
+- [x] 外置 TF 卡读写
+- [x] U 盘读写
+- [x] 触摸
+- [x] 分辨率
+- [x] 电量显示
+- [x] MTK PE 2.0 快充
+- [x] CPU 温度显示
+- [x] bootctrl
+- [x] 设备系统正常启动
+- [x] 用户 0 的 data 能正常解密
+
+
+
+
+
+如果您的设备被社区放弃支持——那 TWRP 会助力这个设备走向星辰大海。
+
+这机器上能解密的 TWRP，全网就这一份——别认错了大佬。
+
+这twrp只认中国版刷机包 20240328 版本。国际版刷上去，要么开不了机，要么解不了密；想要解密，自己去刷国内版。
+
+当初一堆老外笑这事儿做不出来，AI 在这上面花了好多钱没折腾出来，最后是我做出来的。所以国际版为啥不行就别再问第二遍了——想解密，刷国内版。
+
+Go learn your Chinese properly.
+
+Want to decrypt? Go flash the Chinese firmware. International firmware isn't welcome here. I'm not wasting my time on international firmware support either — TWRP decryption simply doesn't work on it. No wonder you couldn't do it.
+
+Нужна расшифровка? Иди и прошивай китайскую прошивку. Международной прошивке здесь не место. Я тоже не собираюсь тратить время на её поддержку — расшифровка TWRP на ней просто не работает. Неудивительно, что у вас ничего не вышло.
+
+作者 QQ：3091329694
+纸飞机 Telegram：t.me/debian8886
+酷安：http://www.coolapk.com/u/26449009
+
+这是第一版，请广大用户积极进行测试，后期会发布第二版，这个才是真正完善的版本，预计到第三版。第四版会推出 OrangeFox Recovery Project，情况允许会添加 WiFi 功能，敬请期待。
+
+## 编译
+### TWRP
+
+克隆源码：
+
+```
+repo init --depth=1 -u https://github.com/minimal-manifest-twrp/platform_manifest_twrp_aosp.git -b twrp-12.1
+```
+
+同步源码：
+
+```
+repo sync -c -f -j8
+```
+
+进入源码目录：
+
+```
+cd <source-dir>
+```
+
+加载编译环境(注：禁止使用. build/envsetup.sh,否则会让机魂以为你偷懒，随机给你报错)：
+
+```
+source build/envsetup.sh
+```
+
+选择你的构建目标：
+
+```
+lunch twrp_T1030M-eng
+```
+
+开始编译：
+
+```
+make vendorbootimage -jN
+```
