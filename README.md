@@ -72,6 +72,10 @@ Want to decrypt? Go flash the Chinese firmware. International firmware isn't wel
 ## 编译
 ### TWRP
 
+运行 `source build/envsetup.sh` 以后，脚本会自动 patch 您的源码，若要还原的话请看 Restore 分支。
+
+After running `source build/envsetup.sh`, the script will automatically patch your source tree. To revert, see the Restore branch.
+
 克隆源码：
 
 ```
