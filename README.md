@@ -88,6 +88,8 @@ repo init --depth=1 -u https://github.com/minimal-manifest-twrp/platform_manifes
 repo sync -c -f -j8
 ```
 
+悦啊~
+
 进入源码目录：
 
 ```
