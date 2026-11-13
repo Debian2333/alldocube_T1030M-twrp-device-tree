@@ -51,7 +51,8 @@ MicroSD                 | microSDXC（独立卡槽）
 
 如果您的设备被社区放弃支持——那 TWRP 会助力这个设备走向星辰大海。
 
-这机器上能解密的 TWRP，全网就这一份——别认错了大佬。
+这机器上能解密的 TWRP，全网就这一份——别认错了大佬
+触摸补丁使用了[点击查看链接](https://github.com/rtyutechstudio/himax_twrp_sourcecode-patch)
 
 这twrp只认中国版刷机包 20240328 版本。国际版刷上去，要么开不了机，要么解不了密；想要解密，自己去刷国内版。
 
