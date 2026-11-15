@@ -44,6 +44,7 @@ MicroSD                 | microSDXC（独立卡槽）
 - [x] bootctrl
 - [x] 设备系统正常启动
 - [x] 用户 0 的 data 能正常解密
+- [x] 关机
 
 
 
