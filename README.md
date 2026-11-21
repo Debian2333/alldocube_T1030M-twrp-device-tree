@@ -4,4 +4,8 @@
 bash ./restore.sh
 
 
+
+
+```markdown
+
 Clone the Restore branch, then name the folder whatever you want for the cloned content. Put the folder in the source code root directory, navigate into it, and run restore.sh to restore the backup
