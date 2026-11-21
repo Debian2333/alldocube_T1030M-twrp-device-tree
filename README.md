@@ -1,3 +1,7 @@
-按照vendorsetup.sh的复制逻辑还原即可
+克隆Restore分支，然后克隆下来的东西，文件夹名称随意，将文件夹放到源码根目录并进入文件夹然后执行restore.sh,即可恢复备份
 
-Just restore it using the copy logic in vendorsetup..sh
+```bash
+bash ./restore.sh
+
+
+Clone the Restore branch, then name the folder whatever you want for the cloned content. Put the folder in the source code root directory, navigate into it, and run restore.sh to restore the backup
