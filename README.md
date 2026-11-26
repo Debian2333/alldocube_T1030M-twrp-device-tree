@@ -18,7 +18,7 @@ MicroSD                 | microSDXC（独立卡槽）
 
 ## 设备图片
 
-![ Alldocube iPlay50 Pro ](https://www.alldocube.com/en/wp-content/uploads/2022/11/1668754935-iplay50-thum.png "Alldocube iPlay50 Pro")
+![ Alldocube iPlay50 Pro ](https://www.51cube.com/wp-content/uploads/2023/08/1701670778-iplay50promax-thum.png "Alldocube iPlay50 Pro")
 
 ## 功能
 
