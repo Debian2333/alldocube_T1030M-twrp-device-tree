@@ -26,6 +26,24 @@ MicroSD                 | microSDXC（独立卡槽）
 
 警告：刷了米系，MIUI，澎湃os的用户不要刷入此TWRP有可能会导致数据被格式化或者加密密钥损坏
 
+注意，如果设备的安全补丁版本级别为。不是2024 1月1日，那TWRP会无法解密data，解决方法为编译的时候找到
+
+recovery/root/bak/prop.sh：
+
+```
+resetprop ro.build.version.security_patch "2024-01-01"
+```
+
+改成你的安全补丁版本级别
+
+或者你去看这篇文章
+[酷安](https://www.coolapk.com/feed/75328458?s=YjA4ZGJiMGExOTM5NDcxZzZiMGIwNDQ0ega1591)
+
+Note that if the device's security patch version level is not January 1, 2024, then TWRP won't be able to decrypt the data. The solution is to find the correct version during compilation "resetprop ro.build.version.security_patch "2024-01-01""
+
+Change it to the security patch version level that shows up in your system
+
+
 Note: The 128 GB devices are not compatible and have not been tested. They only work properly on 256 GB devices. Flashing the firmware on 128 GB devices may cause issues like abnormal screen resolution or a non-illuminated screen - these are very likely to happen. There might also be no touch response or erratic touch functionality. Please do not try flashing the firmware on 128 GB devices yourself. If you want to test them, please come to me directly
 
 Warning: Users who have already installed MIUI or hyperOS should not flash this TWRP as it may cause data to be formatted or the encryption key to be damaged
