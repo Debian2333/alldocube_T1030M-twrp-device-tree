@@ -22,7 +22,7 @@ MicroSD                 | microSDXC（独立卡槽）
 
 ## 功能
 
-注意，128 GB设备未适配，未测试，只在256设备上测试正常，在128 GB设备上刷入可能会导致，屏幕显示分辨率不正常或者屏幕不亮，较大概率出现。没有触摸等等，或者触摸乱跳，128 GB设备请不要自己刷入测试。要测试的话请主动来找我，QQ号在下边
+
 
 警告：刷了米系，MIUI，澎湃os的用户不要刷入此TWRP有可能会导致数据被格式化或者加密密钥损坏
 
@@ -44,9 +44,7 @@ Note that if the device's security patch version level is not January 1, 2024, t
 Change it to the security patch version level that shows up in your system
 
 
-Note: The 128 GB devices are not compatible and have not been tested. They only work properly on 256 GB devices. Flashing the firmware on 128 GB devices may cause issues like abnormal screen resolution or a non-illuminated screen - these are very likely to happen. There might also be no touch response or erratic touch functionality. Please do not try flashing the firmware on 128 GB devices yourself. If you want to test them, please come to me directly
 
-Warning: Users who have already installed MIUI or hyperOS should not flash this TWRP as it may cause data to be formatted or the encryption key to be damaged
 
 能用的情况：
 
@@ -71,7 +69,7 @@ Warning: Users who have already installed MIUI or hyperOS should not flash this 
 - [x] 设备系统正常启动
 - [x] 用户 0 的 data 能正常解密
 - [x] 关机
-- [?] 128 GB设备未测试
+- [x] 128 GB联咏触摸屏已测试正常
 
 
 
