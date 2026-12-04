@@ -20,8 +20,16 @@ MicroSD                 | microSDXC（独立卡槽）
 
 ![ Alldocube iPlay50 Pro ](https://www.51cube.com/wp-content/uploads/2023/08/1701670778-iplay50promax-thum.png "Alldocube iPlay50 Pro")
 
-## 功能
+## 说明
 
+联咏触摸屏设备的触摸补丁是由酷安FUTA_NARI制作[酷安](http://www.coolapk.com/u/21251652)
+
+
+128 GBNT36523触摸设备在recovery下会无法触摸
+NVT-ts nvt_driver_init 2565: tp not use except normal or factory or alarm
+检测是否在正常或者工厂模式，否则驱动不触发probe，直接退出
+bootmode: 0x2（Recovery 模式）下直接拦截返回 0，未注册输入设备。
+解决方案是修改文件偏移 0x02BCF8 处 4 字节，将 68 0A 40 B9 改为 ARM64 无条件跳转 b +0x20（08 00 00 14），跳过 Recovery 模式拦截并直接进入驱动注册，已经修改的驱动文件已经包含在此设备树
 
 
 警告：刷了米系，MIUI，澎湃os的用户不要刷入此TWRP有可能会导致数据被格式化或者加密密钥损坏
@@ -43,7 +51,7 @@ Note that if the device's security patch version level is not January 1, 2024, t
 
 Change it to the security patch version level that shows up in your system
 
-
+## 功能
 
 
 能用的情况：
