@@ -147,7 +147,7 @@ TW_INPUT_REMAP_TRACKING_ID_TO_BTN_TOUCH := true
 TARGET_RECOVERY_DEVICE_MODULES += android.hardware.input.processor
 
 # TWRP Configuration
-TW_DEVICE_VERSION := iPlay 50 Pro
+TW_DEVICE_VERSION := iPlay 50 Pro_by-Debian233_gitlab
 TWRP_EVENT_LOGGING := true
 TW_INCLUDE_LPTOOLS := true
 TW_INCLUDE_REPACKTOOLS := true
