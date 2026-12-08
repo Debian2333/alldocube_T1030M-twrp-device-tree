@@ -51,7 +51,7 @@ keydate源码还有工作原理，请移步到keydate-gen分支
 
 - [x] ADB
 - [x] 显示
-- [x] Fastbootd正常 (线刷分区未测试，正常概率 99.99%）
+- [x] Fastbootd正常 已测试刷入分区完全正常
 - [x] MTP
 - [x] Sideload
 - [x] USB OTG
