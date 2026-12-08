@@ -32,24 +32,17 @@ bootmode: 0x2（Recovery 模式）下直接拦截返回 0，未注册输入设�
 解决方案是修改文件偏移 0x02BCF8 处 4 字节，将 68 0A 40 B9 改为 ARM64 无条件跳转 b +0x20（08 00 00 14），跳过 Recovery 模式拦截并直接进入驱动注册，已经修改的驱动文件已经包含在此设备树
 
 
-警告：刷了米系，MIUI，澎湃os的用户不要刷入此TWRP有可能会导致数据被格式化或者加密密钥损坏
+警告：刷了米系，MIUI，澎湃os的用户不要刷入此TWRP有可能会导致数据被格式化或者加密密钥损坏或者无法解密，不开机等等
 
-注意，如果设备的安全补丁版本级别为。不是2024 1月1日，那TWRP会无法解密data，解决方法为编译的时候找到
+喜报：安全补丁自识别功能已在V3加入，以后不需要查看你设备的安全补丁版本是否为2024 1月1日了，twrp会通过我自己的`keydate`工具自动识别出安全补丁版本级别。只要你data，metadata分区未损坏都可以，即使super损坏，你知道锁屏密码的情况下，仍然能抢救出你的宝贵的数据，而不需要查看安全补丁版本级别
+酷安这篇帖子已经不用参考，除非你用的是老版本TWRP。如果是老版本，请尽快升级到第三版[酷安-修改你的安全补丁(该帖已无参考性)](https://www.coolapk.com/feed/75328458?s=YjA4ZGJiMGExOTM5NDcxZzZiMGIwNDQ0ega1591)
 
-recovery/root/bak/prop.sh：
+keydate源码还有工作原理，请移步到keydate-gen分支
 
-```
-resetprop ro.build.version.security_patch "2024-01-01"
-```
 
-改成你的安全补丁版本级别
 
-或者你去看这篇文章
-[酷安](https://www.coolapk.com/feed/75328458?s=YjA4ZGJiMGExOTM5NDcxZzZiMGIwNDQ0ega1591)
 
-Note that if the device's security patch version level is not January 1, 2024, then TWRP won't be able to decrypt the data. The solution is to find the correct version during compilation "resetprop ro.build.version.security_patch "2024-01-01""
 
-Change it to the security patch version level that shows up in your system
 
 ## 功能
 
@@ -78,6 +71,10 @@ Change it to the security patch version level that shows up in your system
 - [x] 用户 0 的 data 能正常解密
 - [x] 关机
 - [x] 128 GB联咏触摸屏已测试正常
+- [x] 安全补丁级别自识别
+- [x] TypeC接口耳机播放音频
+- [x] USB声卡输出音频
+
 
 
 
@@ -99,8 +96,8 @@ Want to decrypt? Go flash the Chinese firmware. International firmware isn't wel
 Нужна расшифровка? Иди и прошивай китайскую прошивку. Международной прошивке здесь не место. Я тоже не собираюсь тратить время на её поддержку — расшифровка TWRP на ней просто не работает. Неудивительно, что у вас ничего не вышло.
 
 作者 QQ：3091329694
-纸飞机 Telegram：t.me/debian8886
-酷安：http://www.coolapk.com/u/26449009
+电报 Telegram：[电报](t.me/debian8886)
+酷安：[酷安主页](http://www.coolapk.com/u/26449009)
 
 这是第一版，请广大用户积极进行测试，后期会发布第二版，这个才是真正完善的版本，预计到第三版。第四版会推出 OrangeFox Recovery Project，情况允许会添加 WiFi 功能，敬请期待。
 
