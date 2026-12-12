@@ -120,7 +120,8 @@ repo init --depth=1 -u https://github.com/minimal-manifest-twrp/platform_manifes
 repo sync -c -f -j8
 ```
 
-悦啊~
+`悦啊~`
+
 
 进入源码目录：
 
@@ -128,7 +129,7 @@ repo sync -c -f -j8
 cd <source-dir>
 ```
 
-加载编译环境(注：禁止使用. build/envsetup.sh,否则会让机魂以为你偷懒，随机给你报错)：
+加载编译环境(注：禁止使用. build/envsetup.sh,否则会让机魂以为你偷懒，随机给你报错)：注意运行这个命令后，源码有些地方将被覆盖，如需还原，请看Restore分支
 
 ```
 source build/envsetup.sh
