@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自愿支持</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 20px 64px;
+    background: #ffffff;
+    color: #111111;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  
+  .back {
+    display: inline-block;
+    font-size: 14px;
+    color: #777777;
+    text-decoration: none;
+    margin-bottom: 32px;
+  }
+  .back:hover { color: #111111; }
+
+  
+  .intro {
+    font-size: 17px;
+    color: #333333;
+    margin: 0 0 40px;
+  }
+  .intro p { margin: 0 0 14px; }
+
+  
+  details {
+    border-top: 1px solid #e5e5e5;
+    padding: 18px 0;
+  }
+  details:last-of-type {
+    border-bottom: 1px solid #e5e5e5;
+  }
+  summary {
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "＋";
+    font-size: 18px;
+    color: #999999;
+  }
+  details[open] summary::after {
+    content: "－";
+  }
+
+  
+  .detail-body {
+    padding-top: 16px;
+    font-size: 15px;
+    color: #444444;
+  }
+  .detail-body img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 4px 0;
+  }
+  .single-line {
+    margin: 0;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  
+  .footer-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 36px;
+    flex-wrap: wrap;
+    margin-top: 36px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e5e5;
+    font-size: 15px;
+  }
+  .quick-link {
+    color: #111111;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .quick-link:hover { color: #555555; }
+
+  
+  details.qq-details {
+    border-top: none;
+    border-bottom: none;
+    padding: 0;
+    text-align: left;
+  }
+  .qq-details summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #111111;
+    cursor: pointer;
+  }
+  .qq-details summary::after {
+    content: "＋";
+    font-size: 14px;
+    color: #999999;
+  }
+  .qq-details[open] summary::after {
+    content: "－";
+  }
+  .qq-num {
+    display: block;
+    margin-top: 8px;
+    font-size: 15px;
+    color: #444444;
+    user-select: all;   
+    word-break: break-all;
+  }
+</style>
+</head>
+<body>
+
+<main class="wrap">
+
+  
+  <a class="back" href="index.html">← 返回</a>
+
+  
+  <div class="intro">
+    <p>自愿赞助 / 支持本项目，非购买，不提供回报</p>
+    <p>支持爱发电，美国设备树。</p>
+  </div>
+
+  
+  <details>
+    <summary>爱发电捐赠</summary>
+    <div class="detail-body">
+      <img src="images/afd.png" alt="详情图片">
+      
+      <a class="quick-link" href="https://afdian.com/item/aa08bcf4f6de11f1898d525400c8052f"
+         target="_blank" rel="noopener"
+         style="display:inline-block;margin-top:12px;">
+        爱发电链接 →
+      </a>
+    </div>
+  </details>
+
+  
+  <details>
+    <summary>(一种游戏币)</summary>
+    <div class="detail-body">
+      <p class="single-line">0x0ecbb4a4D8ffD1bAa72478e6ba182f52d5Fce9C2</p>
+    </div>
+  </details>
+
+  
+  <div class="footer-row">
+
+    
+    <a class="quick-link" href="http://www.coolapk.com/u/26449009" target="_blank" rel="noopener">
+      酷安主页 →
+    </a>
+
+    
+    <details class="qq-details">
+      <summary>作者QQ</summary>
+      <span class="qq-num">3091329694</span>
+    </details>
+
+    
+    <details class="qq-details">
+      <summary>邮箱</summary>
+      <span class="qq-num">rockchip2026@outlook.com</span>
+    </details>
+
+    
+    <details class="qq-details">
+      <summary>电报</summary>
+      <span class="qq-num">t.me/@debian8886</span>
+    </details>
+
+  </div>
+
+</main>
+
+</body>
+</html>
