@@ -60,6 +60,13 @@ service decypt /system/bin/decypt.sh
     oneshot
     seclabel u:r:recovery:s0
     
+service fbd /system/bin/fbd.sh
+    user root
+    group root
+    disabled
+    oneshot
+    seclabel u:r:recovery:s0    
+    
 # When recovery service is running, start the vendor DLKM module loading service
 on property:init.svc.recovery=running
     start load_vendor_dlkm_modules
@@ -71,6 +78,9 @@ on property:crypto.ready=1
     start vendor.keymint-default
     start vendor.gatekeeper-1-0
    # start gatekeeperd
+   
+on property:ro.twrp.fastbootd=1
+    start fbd
     
 	
 	

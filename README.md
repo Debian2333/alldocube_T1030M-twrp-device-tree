@@ -39,6 +39,8 @@ bootmode: 0x2（Recovery 模式）下直接拦截返回 0，未注册输入设�
 
 keydate源码还有工作原理，请移步到keydate-gen分支
 
+修复Fastbootd进去之后USB无响应，需要先切换到ADB再切换回来的问题，目前进入Fastbootd等待5秒之后就可以直接联机
+
 
 
 
