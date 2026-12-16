@@ -85,7 +85,7 @@ keydate源码还有工作原理，请移步到keydate-gen分支
 
 
 
-
+添加加快解密并进入速度的补丁
 
 如果您的设备被社区放弃支持——那 TWRP 会助力这个设备走向星辰大海。
 
@@ -106,7 +106,7 @@ Want to decrypt? Go flash the Chinese firmware. International firmware isn't wel
 电报 Telegram：[电报](t.me/debian8886)
 酷安：[酷安主页](http://www.coolapk.com/u/26449009)
 
-这是第一版，请广大用户积极进行测试，后期会发布第二版，这个才是真正完善的版本，预计到第三版。第四版会推出 OrangeFox Recovery Project，情况允许会添加 WiFi 功能，敬请期待。
+目前第四版的部分内容已合入设备树
 
 ## 编译
 ### TWRP
