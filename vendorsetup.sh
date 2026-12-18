@@ -25,7 +25,7 @@ while true; do
             export OF_SCREEN_H=2000
             export FOX_VIRTUAL_AB_DEVICE=1
             export FOX_VARIANT="by_Debian233_ofrp_V1"
-            export FOX_USE_DATA_RECOVERY_FOR_SETTINGS=1
+            export OF_FLASHLIGHT_ENABLE=0
             export FOX_INSTALLER_VENDOR_BOOT_RAMDISK_INSTALL=0
             export OF_NO_REFLASH_CURRENT_ORANGEFOX=1
             export FOX_DELETE_AROMAFM=1
