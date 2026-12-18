@@ -2,7 +2,32 @@ cp device/alldocube/T1030M/events.cpp bootable/recovery/minuitwrp/
 cp device/alldocube/T1030M/KeyUtil.cpp system/vold/
 cp device/alldocube/T1030M/FsCrypt.cpp system/vold/
 cp device/alldocube/T1030M/fs_mgr.cpp system/core/fs_mgr/
-cp device/alldocube/T1030M/partition.cpp bootable/recovery/
+
+while true; do
+    echo "请选择你的构建目标"
+    echo "1. TWRP"
+    echo "2. Orange Fox"
+    read choice
+    case $choice in
+        1)
+            cp device/alldocube/T1030M/partition.cpp bootable/recovery/
+            break
+            ;;
+        2)
+            cp device/alldocube/T1030M/of/partition_of.cpp bootable/recovery/partition.cpp
+            cp device/alldocube/T1030M/images/maintainer.png bootable/recovery/gui/theme/portrait_hdpi/images/Default/About/
+            export OF_MAINTAINER="Debian233"
+            export FOX_MAINTAINER_PATCH_VERSION=1
+            export OF_DISABLE_MIUI_OTA_BY_DEFAULT=1
+            export OF_NO_MIUI_PATCH_WARNING=1
+            export OF_STATUS_H=48
+            export OF_SCREEN_H=2000
+            export FOX_VIRTUAL_AB_DEVICE=1
+            break
+            ;;
+    esac
+done
+
 sleep 0.5
 
 
@@ -15,5 +40,3 @@ echo 触摸屏补丁使用了@rtyutechstudio的https://github.com/rtyutechstudio
 echo "The touchscreen patch is already in use @rtyutechstudio https://github.com/rtyutechstudio/himax_twrp_sourcecode-patch.git"
 
 echo "done."
-
-
