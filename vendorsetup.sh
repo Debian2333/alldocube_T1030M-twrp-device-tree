@@ -20,9 +20,19 @@ while true; do
             export FOX_MAINTAINER_PATCH_VERSION=1
             export OF_DISABLE_MIUI_OTA_BY_DEFAULT=1
             export OF_NO_MIUI_PATCH_WARNING=1
+            export OF_DISABLE_MIUI_SPECIFIC_FEATURES=1
             export OF_STATUS_H=48
             export OF_SCREEN_H=2000
             export FOX_VIRTUAL_AB_DEVICE=1
+            export FOX_VARIANT="by_Debian233_ofrp_V1"
+            export FOX_USE_DATA_RECOVERY_FOR_SETTINGS=1
+            export FOX_INSTALLER_VENDOR_BOOT_RAMDISK_INSTALL=0
+            export OF_NO_REFLASH_CURRENT_ORANGEFOX=1
+            export FOX_DELETE_AROMAFM=1
+            export FOX_USE_LZ4_BINARY=1
+            export FOX_USE_XZ_UTILS=1
+            export FOX_USE_ZSTD_BINARY=1
+            export OF_ENABLE_ALL_PARTITION_TOOLS=1
             break
             ;;
     esac
